@@ -74,52 +74,52 @@ Sunday                   137 commits         ████░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Markdown                 22 hrs 58 mins      ███████████░░░░░░░░░░░░░░   42.72 % 
-Bash                     10 hrs 7 mins       █████░░░░░░░░░░░░░░░░░░░░   18.82 % 
-Apex                     8 hrs 45 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.28 % 
-XML                      6 hrs 10 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.50 % 
-JSON                     2 hrs 14 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.17 % 
+Markdown                 12 hrs 56 mins      ████████░░░░░░░░░░░░░░░░░   31.76 % 
+Bash                     9 hrs 40 mins       ██████░░░░░░░░░░░░░░░░░░░   23.72 % 
+Apex                     7 hrs 32 mins       █████░░░░░░░░░░░░░░░░░░░░   18.49 % 
+XML                      6 hrs 10 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.17 % 
+JSON                     1 hr 45 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.32 % 
 
 🔥 Editors: 
-Copilot CLI              23 hrs 10 mins      ███████████░░░░░░░░░░░░░░   43.11 % 
-Copilot                  21 hrs 44 mins      ██████████░░░░░░░░░░░░░░░   40.42 % 
-VS Code                  8 hrs 25 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.67 % 
-Zsh                      25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.80 % 
+Copilot                  17 hrs 5 mins       ██████████░░░░░░░░░░░░░░░   41.94 % 
+Copilot CLI              15 hrs 59 mins      ██████████░░░░░░░░░░░░░░░   39.25 % 
+VS Code                  7 hrs 15 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.82 % 
+Zsh                      24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
 
 🐱‍💻 Projects: 
-ai-toolkit               22 hrs 42 mins      ███████████░░░░░░░░░░░░░░   42.24 % 
-to-sf-sfdcmaster         13 hrs 12 mins      ██████░░░░░░░░░░░░░░░░░░░   24.56 % 
-sf-cps                   10 hrs 31 mins      █████░░░░░░░░░░░░░░░░░░░░   19.56 % 
-salesforce-lab           2 hrs 53 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.37 % 
-work-reflections         2 hrs 48 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.23 % 
+ai-toolkit               13 hrs 22 mins      ████████░░░░░░░░░░░░░░░░░   32.81 % 
+to-sf-sfdcmaster         12 hrs 50 mins      ████████░░░░░░░░░░░░░░░░░   31.49 % 
+sf-cps                   10 hrs 29 mins      ██████░░░░░░░░░░░░░░░░░░░   25.76 % 
+work-reflections         2 hrs 32 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.22 % 
+contexts                 1 hr 17 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.16 % 
 
 💻 Operating System: 
-WSL                      53 hrs 46 mins      █████████████████████████   100.00 % 
+WSL                      40 hrs 45 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 52 hrs (96.71%)
+⏱ AI Coding Time: 39 hrs 2 mins (95.78%)
 
-✍️ 2,262 lines written by AI, 3,869 lines written by hand (36.89% AI-written)
+✍️ 1,858 lines written by AI, 3,868 lines written by hand (32.45% AI-written)
 
-🔤 113,606,745 Input Tokens, 12,163,710 Output Tokens
+🔤 89,391,089 Input Tokens, 9,526,971 Output Tokens
 
-💵 $3612.85 Estimated AI Cost This Week
+💵 $3514.35 Estimated AI Cost This Week
 
-🧠 109 AI Sessions, 1139 AI Prompts
+🧠 86 AI Sessions, 804 AI Prompts
 
-GPT                      3,111 lines         ████████████████████████░   95.72 % 
-Code                     139 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   04.28 % 
+GPT                      2,752 lines         ████████████████████████░   95.19 % 
+Code                     139 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   04.81 % 
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 36.89% of written lines came from AI
-📄 Detailed Prompter — average 521 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
-🔍 Hands-On Reviewer — 70.87% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 32.45% of written lines came from AI
+📄 Detailed Prompter — average 533 characters per prompt
+🔁 Iterative Prompter — average 9 prompts per session
+🔍 Hands-On Reviewer — 74.87% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -132,7 +132,7 @@ JavaScript               1 repo              ████████░░░�
 
 
 
- Last Updated on 29/11/2026 05:07:47 UTC
+ Last Updated on 30/11/2026 05:46:13 UTC
 <!--END_SECTION:waka-->
 
 </details>
