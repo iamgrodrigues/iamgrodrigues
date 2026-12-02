@@ -29,42 +29,42 @@
 <br>
   
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C284%20hrs%2018%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C294%20hrs%2023%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-186%20hrs%2038%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-194%20hrs%2017%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-57.12%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-544.50%20thousand%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 3.3 kB Used in GitHub's Storage 
+> 📦 8.0 kB Used in GitHub's Storage 
  > 
-> 🏆 484 Contributions in the Year 2026
+> 🏆 488 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
 > 📜 2 Public Repositories 
  > 
-> 🔑 3 Private Repositories 
+> 🔑 4 Private Repositories 
  > 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                227 commits         ███████░░░░░░░░░░░░░░░░░░   27.22 % 
-🌆 Daytime                170 commits         █████░░░░░░░░░░░░░░░░░░░░   20.38 % 
-🌃 Evening                205 commits         ██████░░░░░░░░░░░░░░░░░░░   24.58 % 
-🌙 Night                  232 commits         ███████░░░░░░░░░░░░░░░░░░   27.82 % 
+🌞 Morning                234 commits         ███████░░░░░░░░░░░░░░░░░░   27.40 % 
+🌆 Daytime                171 commits         █████░░░░░░░░░░░░░░░░░░░░   20.02 % 
+🌃 Evening                210 commits         ██████░░░░░░░░░░░░░░░░░░░   24.59 % 
+🌙 Night                  239 commits         ███████░░░░░░░░░░░░░░░░░░   27.99 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   142 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.03 % 
-Tuesday                  81 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.71 % 
-Wednesday                109 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.07 % 
-Thursday                 129 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.47 % 
-Friday                   110 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.19 % 
-Saturday                 126 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.11 % 
-Sunday                   137 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.43 % 
+Monday                   147 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.21 % 
+Tuesday                  82 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.60 % 
+Wednesday                111 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.00 % 
+Thursday                 140 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.39 % 
+Friday                   110 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.88 % 
+Saturday                 126 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.75 % 
+Sunday                   138 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.16 % 
 ```
 
 
@@ -74,64 +74,63 @@ Sunday                   137 commits         ████░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Bash                     10 hrs 28 mins      ████████░░░░░░░░░░░░░░░░░   32.59 % 
-Markdown                 8 hrs 14 mins       ██████░░░░░░░░░░░░░░░░░░░   25.63 % 
-Apex                     7 hrs 49 mins       ██████░░░░░░░░░░░░░░░░░░░   24.34 % 
-XML                      4 hrs 28 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.93 % 
-JSON                     26 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.38 % 
+Markdown                 9 hrs 22 mins       ████████░░░░░░░░░░░░░░░░░   31.88 % 
+Bash                     8 hrs 46 mins       ███████░░░░░░░░░░░░░░░░░░   29.84 % 
+Apex                     8 hrs 4 mins        ███████░░░░░░░░░░░░░░░░░░   27.42 % 
+XML                      2 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.92 % 
+JSON                     27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.54 % 
 
 🔥 Editors: 
-Copilot                  11 hrs 59 mins      █████████░░░░░░░░░░░░░░░░   37.33 % 
-Copilot CLI              11 hrs 17 mins      █████████░░░░░░░░░░░░░░░░   35.14 % 
-VS Code                  8 hrs 34 mins       ███████░░░░░░░░░░░░░░░░░░   26.67 % 
-Zsh                      16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
+VS Code                  9 hrs 55 mins       ████████░░░░░░░░░░░░░░░░░   33.75 % 
+Copilot CLI              9 hrs 45 mins       ████████░░░░░░░░░░░░░░░░░   33.15 % 
+Copilot                  9 hrs 31 mins       ████████░░░░░░░░░░░░░░░░░   32.35 % 
+Zsh                      13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.74 % 
 
 🐱‍💻 Projects: 
-to-sf-sfdcmaster         14 hrs 37 mins      ███████████░░░░░░░░░░░░░░   45.50 % 
-sf-cps                   7 hrs 2 mins        █████░░░░░░░░░░░░░░░░░░░░   21.90 % 
-ai-toolkit               3 hrs 43 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.61 % 
-work-reflections         3 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.77 % 
-salesforce-copilot       2 hrs 27 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.67 % 
+to-sf-sfdcmaster         13 hrs 57 mins      ████████████░░░░░░░░░░░░░   47.45 % 
+salesforce-copilot       6 hrs 32 mins       ██████░░░░░░░░░░░░░░░░░░░   22.25 % 
+sf-cps                   3 hrs 39 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.44 % 
+ai-toolkit               3 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.33 % 
+work-reflections         2 hrs 1 min         ██░░░░░░░░░░░░░░░░░░░░░░░   06.89 % 
 
 💻 Operating System: 
-WSL                      32 hrs 8 mins       █████████████████████████   100.00 % 
+WSL                      29 hrs 25 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 28 hrs 3 mins (87.32%)
+⏱ AI Coding Time: 23 hrs 3 mins (78.39%)
 
-✍️ 455 lines written by AI, 3,988 lines written by hand (10.24% AI-written)
+✍️ 233 lines written by AI, 460 lines written by hand (33.62% AI-written)
 
-🔤 66,095,097 Input Tokens, 8,540,614 Output Tokens
+🔤 75,252,623 Input Tokens, 10,443,979 Output Tokens
 
-💵 $219.66 Estimated AI Cost This Week
+💵 $278.04 Estimated AI Cost This Week
 
-🧠 24 AI Sessions, 434 AI Prompts
+🧠 24 AI Sessions, 320 AI Prompts
 
-GPT                      461 lines           █████████████████████████   100.00 % 
+GPT                      234 lines           █████████████████████████   100.00 % 
 Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 10.24% of written lines came from AI
-📄 Detailed Prompter — average 585 characters per prompt
-🔁 Iterative Prompter — average 18 prompts per session
-🔍 Hands-On Reviewer — 93.58% of changed lines were hand-edited
+⚖️ Balanced with AI — 33.62% of written lines came from AI
+📝 Concise Prompter — average 377 characters per prompt
+🔁 Iterative Prompter — average 13 prompts per session
+🔍 Hands-On Reviewer — 82.38% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
 
 ```text
-Python                   2 repos             █████████████████░░░░░░░░   66.67 % 
-JavaScript               1 repo              ████████░░░░░░░░░░░░░░░░░   33.33 % 
+Python                   3 repos             ███████████████████░░░░░░   75.00 % 
+JavaScript               1 repo              ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
 ```
 
 
 
 
- Last Updated on 01/12/2026 13:48:04 UTC
+ Last Updated on 02/12/2026 19:45:13 UTC
 <!--END_SECTION:waka-->
 
 </details>
