@@ -74,51 +74,51 @@ Sunday                   111 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Apex                     14 hrs 37 mins      ███████████░░░░░░░░░░░░░░   42.85 % 
-XML                      9 hrs 33 mins       ███████░░░░░░░░░░░░░░░░░░   28.00 % 
-Markdown                 4 hrs 54 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.38 % 
-Bash                     2 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.46 % 
-JSON                     1 hr 35 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
+Apex                     14 hrs 37 mins      ███████████░░░░░░░░░░░░░░   43.28 % 
+XML                      9 hrs 33 mins       ███████░░░░░░░░░░░░░░░░░░   28.28 % 
+Markdown                 4 hrs 47 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.18 % 
+Bash                     2 hrs 9 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.40 % 
+JSON                     1 hr 32 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.58 % 
 
 🔥 Editors: 
-Copilot CLI              13 hrs 9 mins       ██████████░░░░░░░░░░░░░░░   38.53 % 
-VS Code                  10 hrs 16 mins      ████████░░░░░░░░░░░░░░░░░   30.09 % 
-Copilot                  5 hrs 53 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.24 % 
-Codex Vscode             4 hrs               ███░░░░░░░░░░░░░░░░░░░░░░   11.77 % 
-Zsh                      48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.38 % 
+Copilot CLI              12 hrs 56 mins      ██████████░░░░░░░░░░░░░░░   38.28 % 
+VS Code                  10 hrs 16 mins      ████████░░░░░░░░░░░░░░░░░   30.39 % 
+Copilot                  5 hrs 49 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.25 % 
+Codex Vscode             4 hrs               ███░░░░░░░░░░░░░░░░░░░░░░   11.88 % 
+Zsh                      44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.20 % 
 
 🐱‍💻 Projects: 
-sf-cps                   22 hrs 3 mins       ████████████████░░░░░░░░░   64.65 % 
-to-sf-sfdcmaster         7 hrs 40 mins       ██████░░░░░░░░░░░░░░░░░░░   22.47 % 
-contexts                 2 hrs 14 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.55 % 
-work-reflections         47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.31 % 
-sfdev                    31 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.56 % 
+sf-cps                   21 hrs 59 mins      ████████████████░░░░░░░░░   65.07 % 
+to-sf-sfdcmaster         7 hrs 39 mins       ██████░░░░░░░░░░░░░░░░░░░   22.67 % 
+contexts                 2 hrs 14 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.61 % 
+work-reflections         47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.34 % 
+sfdev                    21 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
 
 💻 Operating System: 
-WSL                      34 hrs 7 mins       █████████████████████████   100.00 % 
+WSL                      33 hrs 47 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 29 hrs 44 mins (87.15%)
+⏱ AI Coding Time: 29 hrs 24 mins (87.04%)
 
-✍️ 3,627 lines written by AI, 726 lines written by hand (83.32% AI-written)
+✍️ 3,561 lines written by AI, 726 lines written by hand (83.07% AI-written)
 
-🔤 119,739,598 Input Tokens, 19,640,732 Output Tokens
+🔤 119,375,520 Input Tokens, 19,640,732 Output Tokens
 
-💵 $418.45 Estimated AI Cost This Week
+💵 $417.46 Estimated AI Cost This Week
 
-🧠 15 AI Sessions, 379 AI Prompts
+🧠 10 AI Sessions, 370 AI Prompts
 
-GPT                      4,654 lines         █████████████████████████   100.00 % 
+GPT                      4,588 lines         █████████████████████████   100.00 % 
 Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 83.32% of written lines came from AI
-📄 Detailed Prompter — average 769 characters per prompt
-🔁 Iterative Prompter — average 25 prompts per session
-🚀 High AI Trust — 17.66% of changed lines were hand-edited
+🤖 AI-Driven — 83.07% of written lines came from AI
+📄 Detailed Prompter — average 775 characters per prompt
+🔁 Iterative Prompter — average 37 prompts per session
+🚀 High AI Trust — 17.87% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -131,7 +131,7 @@ JavaScript               1 repo              ██████░░░░░�
 
 
 
- Last Updated on 13/12/2026 11:17:29 UTC
+ Last Updated on 14/12/2026 12:01:03 UTC
 <!--END_SECTION:waka-->
 
 </details>
