@@ -4,7 +4,7 @@
 <img align="left" src="https://raw.githubusercontent.com/iamgrodrigues/iamgrodrigues/master/Assets/dev.gif" width="350" alt="A relaxed developer at a computer" />
 <p align="left">
 <a href="https://www.linkedin.com/in/iamgrodrigues" rel="nofollow"><img alt="Guilherme's LinkedIn" height="32" src="https://www.vectorlogo.zone/logos/linkedin/linkedin-icon.svg" /></a>&nbsp;&nbsp;
-<a href="https://trailblazer.me/id/iamgrodrigues" rel="nofollow"><img alt="Guilherme's Trailblazer profile" height="32" src="https://trailhead.salesforce.com/assets/trailhead-logo-5d3354441b4d8b97f21075b65e2aea266780d45943bbb36796ac25dc7cf4adc9.svg" /></a>&nbsp;&nbsp;
+<a href="https://trailblazer.me/id/iamgrodrigues" rel="nofollow"><img alt="Guilherme's Trailblazer profile" height="32" src="https://wp.sfdcdigital.com/en-us/wp-content/uploads/sites/4/2024/06/icon-trailhead.svg?w=1024" /></a>&nbsp;&nbsp;
 <a href="https://salesforce.stackexchange.com/users/93793/iamgrodrigues" rel="nofollow"><img alt="Guilherme's Salesforce Stack Exchange" height="32" src="https://www.vectorlogo.zone/logos/stackexchange/stackexchange-icon.svg" /></a>&nbsp;&nbsp;
 <a href="https://stackoverflow.com/users/14347023/iamgrodrigues" rel="nofollow"><img alt="Guilherme's Stack Overflow" height="32" src="https://www.vectorlogo.zone/logos/stackoverflow/stackoverflow-icon.svg" /></a>&nbsp;&nbsp;
 <a href="https://www.instagram.com/iamgrodrigues" rel="nofollow"><img alt="Guilherme's Instagram" height="32" src="https://www.vectorlogo.zone/logos/instagram/instagram-icon.svg" /></a>
