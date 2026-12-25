@@ -29,9 +29,9 @@
 <br>
   
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C381%20hrs%2028%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C384%20hrs%203%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-269%20hrs%2031%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-271%20hrs%2026%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-6.03%20million%20lines%20of%20code-blue?style=flat)
 
@@ -74,51 +74,51 @@ Sunday                   114 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-XML                      7 hrs 48 mins       ████████░░░░░░░░░░░░░░░░░   30.42 % 
-Bash                     7 hrs               ███████░░░░░░░░░░░░░░░░░░   27.27 % 
-Markdown                 3 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.95 % 
-Apex                     2 hrs 42 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.56 % 
-Python                   1 hr 47 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.96 % 
+XML                      8 hrs 23 mins       ████████░░░░░░░░░░░░░░░░░   31.06 % 
+Bash                     7 hrs 20 mins       ███████░░░░░░░░░░░░░░░░░░   27.17 % 
+Markdown                 3 hrs 56 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.58 % 
+Apex                     2 hrs 42 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.03 % 
+Python                   1 hr 47 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.61 % 
 
 🔥 Editors: 
-Copilot CLI              12 hrs 2 mins       ████████████░░░░░░░░░░░░░   46.90 % 
-Copilot                  6 hrs 46 mins       ███████░░░░░░░░░░░░░░░░░░   26.39 % 
-VS Code                  4 hrs 52 mins       █████░░░░░░░░░░░░░░░░░░░░   18.97 % 
-Zsh                      1 hr 59 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.73 % 
+Copilot CLI              13 hrs 19 mins      ████████████░░░░░░░░░░░░░   49.26 % 
+Copilot                  7 hrs 14 mins       ███████░░░░░░░░░░░░░░░░░░   26.78 % 
+VS Code                  4 hrs 25 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.36 % 
+Zsh                      2 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.60 % 
 
 🐱‍💻 Projects: 
-sf-cps                   16 hrs 39 mins      ████████████████░░░░░░░░░   64.91 % 
-to-sf-sfdcmaster         3 hrs 54 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.25 % 
-github-activity-mirror   2 hrs 25 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.46 % 
-work-reflections         1 hr 12 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.71 % 
-Terminal                 40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
+sf-cps                   18 hrs 44 mins      █████████████████░░░░░░░░   69.33 % 
+to-sf-sfdcmaster         3 hrs 14 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.98 % 
+github-activity-mirror   2 hrs 25 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.98 % 
+work-reflections         1 hr 7 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.15 % 
+Terminal                 40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.49 % 
 
 💻 Operating System: 
-WSL                      25 hrs 40 mins      █████████████████████████   100.00 % 
+WSL                      27 hrs 2 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 22 hrs 56 mins (89.37%)
+⏱ AI Coding Time: 23 hrs 38 mins (87.47%)
 
-✍️ 3,915 lines written by AI, 11 lines written by hand (99.72% AI-written)
+✍️ 3,913 lines written by AI, 38 lines written by hand (99.04% AI-written)
 
-🔤 156,344,860 Input Tokens, 26,440,449 Output Tokens
+🔤 188,503,929 Input Tokens, 32,057,498 Output Tokens
 
-💵 $629.02 Estimated AI Cost This Week
+💵 $694.06 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 375 AI Prompts
+🧠 13 AI Sessions, 376 AI Prompts
 
-GPT                      5,442 lines         █████████████████████████   100.00 % 
+GPT                      5,440 lines         █████████████████████████   100.00 % 
 Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.72% of written lines came from AI
-📝 Concise Prompter — average 403 characters per prompt
-🔁 Iterative Prompter — average 38 prompts per session
-🚀 High AI Trust — 3.09% of changed lines were hand-edited
+🤖 AI-Driven — 99.04% of written lines came from AI
+📝 Concise Prompter — average 407 characters per prompt
+🔁 Iterative Prompter — average 29 prompts per session
+🚀 High AI Trust — 3.71% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -131,7 +131,7 @@ JavaScript               1 repo              ██████░░░░░�
 
 
 
- Last Updated on 24/12/2026 04:37:46 UTC
+ Last Updated on 25/12/2026 04:17:46 UTC
 <!--END_SECTION:waka-->
 
 </details>
