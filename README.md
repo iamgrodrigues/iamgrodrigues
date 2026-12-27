@@ -74,51 +74,50 @@ Sunday                   114 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Bash                     6 hrs 36 mins       ██████░░░░░░░░░░░░░░░░░░░   23.71 % 
-Apex                     6 hrs 18 mins       ██████░░░░░░░░░░░░░░░░░░░   22.67 % 
-XML                      5 hrs 40 mins       █████░░░░░░░░░░░░░░░░░░░░   20.40 % 
-Markdown                 4 hrs 35 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.50 % 
-Python                   1 hr 47 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.41 % 
+XML                      4 hrs 48 mins       ██████░░░░░░░░░░░░░░░░░░░   22.45 % 
+Apex                     4 hrs 23 mins       █████░░░░░░░░░░░░░░░░░░░░   20.53 % 
+Bash                     4 hrs 21 mins       █████░░░░░░░░░░░░░░░░░░░░   20.35 % 
+Markdown                 3 hrs 41 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.23 % 
+Python                   1 hr 47 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.36 % 
 
 🔥 Editors: 
-Copilot CLI              13 hrs 58 mins      █████████████░░░░░░░░░░░░   50.21 % 
-Copilot                  7 hrs 57 mins       ███████░░░░░░░░░░░░░░░░░░   28.57 % 
-VS Code                  3 hrs 51 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.85 % 
-Zsh                      2 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.37 % 
+Copilot CLI              10 hrs 43 mins      █████████████░░░░░░░░░░░░   50.19 % 
+Copilot                  6 hrs 7 mins        ███████░░░░░░░░░░░░░░░░░░   28.65 % 
+VS Code                  2 hrs 45 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.88 % 
+Zsh                      1 hr 46 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.27 % 
 
 🐱‍💻 Projects: 
-sf-cps                   19 hrs 58 mins      ██████████████████░░░░░░░   71.75 % 
-github-activity-mirror   2 hrs 25 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.72 % 
-to-sf-sfdcmaster         1 hr 47 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.42 % 
-work-reflections         1 hr 46 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.38 % 
-Terminal                 40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.42 % 
+sf-cps                   14 hrs 47 mins      █████████████████░░░░░░░░   69.17 % 
+github-activity-mirror   2 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.36 % 
+to-sf-sfdcmaster         1 hr 47 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.37 % 
+work-reflections         41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.20 % 
+Terminal                 40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.13 % 
 
 💻 Operating System: 
-WSL                      27 hrs 51 mins      █████████████████████████   100.00 % 
+WSL                      21 hrs 22 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 24 hrs 43 mins (88.8%)
+⏱ AI Coding Time: 18 hrs 51 mins (88.22%)
 
-✍️ 3,585 lines written by AI, 36 lines written by hand (99.01% AI-written)
+✍️ 3,115 lines written by AI, 36 lines written by hand (98.86% AI-written)
 
-🔤 162,719,834 Input Tokens, 27,630,941 Output Tokens
+🔤 104,731,053 Input Tokens, 17,723,198 Output Tokens
 
-💵 $628.90 Estimated AI Cost This Week
+💵 $343.78 Estimated AI Cost This Week
 
-🧠 15 AI Sessions, 371 AI Prompts
+🧠 14 AI Sessions, 293 AI Prompts
 
-GPT                      5,352 lines         █████████████████████████   100.00 % 
+GPT                      4,764 lines         █████████████████████████   100.00 % 
 Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.01% of written lines came from AI
-📝 Concise Prompter — average 333 characters per prompt
-🔁 Iterative Prompter — average 25 prompts per session
-🚀 High AI Trust — 1.23% of changed lines were hand-edited
+🤖 AI-Driven — 98.86% of written lines came from AI
+📝 Concise Prompter — average 305 characters per prompt
+🔁 Iterative Prompter — average 21 prompts per session
+🚀 High AI Trust — 1.06% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -131,7 +130,7 @@ JavaScript               1 repo              ██████░░░░░�
 
 
 
- Last Updated on 26/12/2026 04:15:57 UTC
+ Last Updated on 27/12/2026 03:56:04 UTC
 <!--END_SECTION:waka-->
 
 </details>
