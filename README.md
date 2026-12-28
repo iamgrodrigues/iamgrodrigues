@@ -74,50 +74,50 @@ Sunday                   114 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-XML                      4 hrs 48 mins       ██████░░░░░░░░░░░░░░░░░░░   22.45 % 
-Apex                     4 hrs 23 mins       █████░░░░░░░░░░░░░░░░░░░░   20.53 % 
-Bash                     4 hrs 21 mins       █████░░░░░░░░░░░░░░░░░░░░   20.35 % 
-Markdown                 3 hrs 41 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.23 % 
-Python                   1 hr 47 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.36 % 
+XML                      4 hrs 48 mins       ███████░░░░░░░░░░░░░░░░░░   28.44 % 
+Apex                     4 hrs 18 mins       ██████░░░░░░░░░░░░░░░░░░░   25.54 % 
+Markdown                 3 hrs 20 mins       █████░░░░░░░░░░░░░░░░░░░░   19.85 % 
+Bash                     3 hrs 9 mins        █████░░░░░░░░░░░░░░░░░░░░   18.70 % 
+JSON                     38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.77 % 
 
 🔥 Editors: 
-Copilot CLI              10 hrs 43 mins      █████████████░░░░░░░░░░░░   50.19 % 
-Copilot                  6 hrs 7 mins        ███████░░░░░░░░░░░░░░░░░░   28.65 % 
-VS Code                  2 hrs 45 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.88 % 
-Zsh                      1 hr 46 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.27 % 
+Copilot CLI              8 hrs 26 mins       ████████████░░░░░░░░░░░░░   49.98 % 
+Copilot                  5 hrs 27 mins       ████████░░░░░░░░░░░░░░░░░   32.33 % 
+VS Code                  2 hrs 29 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.73 % 
+Zsh                      30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.97 % 
 
 🐱‍💻 Projects: 
-sf-cps                   14 hrs 47 mins      █████████████████░░░░░░░░   69.17 % 
-github-activity-mirror   2 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.36 % 
-to-sf-sfdcmaster         1 hr 47 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.37 % 
-work-reflections         41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.20 % 
-Terminal                 40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.13 % 
+sf-cps                   13 hrs 57 mins      █████████████████████░░░░   82.70 % 
+to-sf-sfdcmaster         1 hr 42 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.09 % 
+work-reflections         41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.05 % 
+contexts                 25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.49 % 
+github-activity-mirror   6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.64 % 
 
 💻 Operating System: 
-WSL                      21 hrs 22 mins      █████████████████████████   100.00 % 
+WSL                      16 hrs 52 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 hrs 51 mins (88.22%)
+⏱ AI Coding Time: 15 hrs 23 mins (91.17%)
 
-✍️ 3,115 lines written by AI, 36 lines written by hand (98.86% AI-written)
+✍️ 188 lines written by AI, 36 lines written by hand (83.93% AI-written)
 
-🔤 104,731,053 Input Tokens, 17,723,198 Output Tokens
+🔤 103,159,494 Input Tokens, 17,229,873 Output Tokens
 
-💵 $343.78 Estimated AI Cost This Week
+💵 $339.36 Estimated AI Cost This Week
 
-🧠 14 AI Sessions, 293 AI Prompts
+🧠 13 AI Sessions, 211 AI Prompts
 
-GPT                      4,764 lines         █████████████████████████   100.00 % 
+GPT                      432 lines           █████████████████████████   100.00 % 
 Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.86% of written lines came from AI
-📝 Concise Prompter — average 305 characters per prompt
-🔁 Iterative Prompter — average 21 prompts per session
-🚀 High AI Trust — 1.06% of changed lines were hand-edited
+🤖 AI-Driven — 83.93% of written lines came from AI
+📝 Concise Prompter — average 290 characters per prompt
+🔁 Iterative Prompter — average 16 prompts per session
+🚀 High AI Trust — 10.56% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -130,7 +130,7 @@ JavaScript               1 repo              ██████░░░░░�
 
 
 
- Last Updated on 27/12/2026 03:56:04 UTC
+ Last Updated on 28/12/2026 04:22:37 UTC
 <!--END_SECTION:waka-->
 
 </details>
